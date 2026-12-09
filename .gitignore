@@ -132,4 +132,6 @@ dmypy.json
 
 .deployment
 
-.idea
+.ideasnake_record.json
+
+snake_record.json
